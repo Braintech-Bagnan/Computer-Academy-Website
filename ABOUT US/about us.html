@@ -1,0 +1,610 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Untitled Document</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Faculty+Glyphic&family=Iceberg&family=Modern+Antiqua&family=Nova+Oval&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Radley:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Dirt&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Zen+Dots&display=swap" rel="stylesheet">
+<style>
+	body{
+	background:#FFFFFF;
+	
+}
+.clear{
+	clear: both;
+}
+*{
+	padding: 0; margin: auto; box-sizing: border-box; outline: 0px;
+}
+img,video{
+	width: 100%;
+	height: auto;
+}
+.container{
+	max-width: 1920px; height: auto; padding: 0px; margin: auto;
+}
+header{
+	padding: 30px;
+	background:#0A1473;
+	}
+	
+	.zen-dots-regular {
+  font-family: "Zen Dots", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+	
+	h1{
+		font-family: "Faculty Glyphic", sans-serif;
+		color: white;
+		text-align: center;
+		font-size:70px;
+	}
+	.aboutus_banner{
+		
+	}
+	.banner{
+		
+	}
+	.banner img{
+		max-width: 1920px;
+		max-height: 500px;
+	}
+	
+	.whatarewe{
+		padding: 10px;
+	}
+	
+	.flex_container{
+		display: flex;
+		justify-content: space-around;
+		align-items: center;
+		
+	}
+	
+	.flex_container_left{
+		max-width: 30%;
+	}
+	
+	.flex_container_right{
+		max-width: 50%;
+	}
+	
+	.flex_container_leftimg{
+		border-radius:14px;
+		width: 500px;
+	height: 500px;
+	background:url("PIC/aaa245759726ab04e968b9bff4981a52.webp");
+	background-size: cover;
+	transition: background-image 0.1s ease; /* Optional smooth fade */
+	
+	}
+	
+	.flex_container_leftimg:hover{
+		background-image: url("PIC/Untitled-1.webp");
+	width: 500px;
+	height: 500px;
+	cursor: pointer;
+	}
+	
+	
+	
+	.audiowide-regular {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+	h2{
+		font-family:"Audiowide", sans-serif;
+		font-size: 50px;
+		color: #BA6405;
+		text-align: center;
+		animation: fadeUp 0.4s ease-out;
+	}
+ 	
+	h3{
+		font-family:"Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+		color: #1947EB;
+		font-size: 25px;
+		text-align: center;
+		padding-top: 15px;
+		animation: fadeUp 0.4s ease-out;
+	}
+	
+	p{
+		font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+		font-size: 18px;
+		color:orangered;
+		
+	}
+	
+	h4{
+		font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+		font-size: 25px;
+		color:#000000;
+		text-align: center;
+	}
+
+	
+	nav{
+	
+}
+ul {
+  list-style-type:none;
+  margin: 0;
+  padding-left: 35%;
+  overflow: hidden;
+  
+}
+
+ul li {
+  float:left;
+  font-size: 20px;
+  font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+}
+
+ul li a {
+  display: block;
+  color:white;
+  font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+  text-align: center;
+  margin: 0 auto;
+  padding: 16px 16px;
+  text-decoration:none;
+
+}
+
+ul li a:hover {
+  text-decoration: underline;
+  color: #90E3F5;
+  
+}
+	
+	
+	@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+	
+	
+/* Alternative 1200px Media Query with Stronger Selectors */
+@media all and (max-width: 1200px) {
+  
+  header {
+    padding: 20px 10px;
+  }
+
+  header h1 {
+    font-size: 52px;
+  }
+
+  header nav ul {
+    padding-left: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  header nav ul li {
+    float: none;
+    display: inline-block;
+  }
+
+  .whatarewe .flex_container {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .whatarewe .flex_container_left,
+  .whatarewe .flex_container_right {
+    max-width: 90%;
+    width: 100%;
+  }
+
+  .whatarewe .flex_container_leftimg,
+  .whatarewe .flex_container_leftimg:hover {
+    width: 380px;
+    height: 380px;
+    margin-bottom: 25px;
+  }
+
+  .whatarewe h2 {
+    font-size: 40px;
+  }
+
+  .whatarewe h3 {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  .whatarewe h4 {
+    font-size: 20px;
+  }
+
+  .whatarewe p {
+    font-size: 16px;
+    text-align: center;
+  }
+}
+
+/* 1199px Media Query Breakpoint */
+@media all and (max-width: 1199px) {
+  
+  header {
+    padding: 20px 10px;
+  }
+
+  header h1 {
+    font-size: 52px;
+  }
+
+  header nav ul {
+    padding-left: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  header nav ul li {
+    float: none;
+    display: inline-block;
+  }
+
+  .whatarewe .flex_container {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .whatarewe .flex_container_left,
+  .whatarewe .flex_container_right {
+    max-width: 90%;
+    width: 100%;
+  }
+
+  .whatarewe .flex_container_leftimg,
+  .whatarewe .flex_container_leftimg:hover {
+    width: 380px;
+    height: 380px;
+    margin-bottom: 25px;
+  }
+
+  .whatarewe h2 {
+    font-size: 40px;
+  }
+
+  .whatarewe h3 {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  .whatarewe h4 {
+    font-size: 20px;
+  }
+
+  .whatarewe p {
+    font-size: 16px;
+    text-align: center;
+  }
+}
+
+/* 991px Media Query Breakpoint (Tablets) */
+@media all and (max-width: 991px) {
+  
+  header {
+    padding: 18px 10px;
+  }
+
+  header h1 {
+    font-size: 44px;
+  }
+
+  header nav ul li {
+    font-size: 18px;
+  }
+
+  header nav ul li a {
+    padding: 12px 12px;
+  }
+
+  .banner img {
+    max-height: 350px;
+    object-fit: cover;
+  }
+
+  .whatarewe .flex_container {
+    padding: 25px 15px;
+  }
+
+  .whatarewe .flex_container_left,
+  .whatarewe .flex_container_right {
+    max-width: 95%;
+  }
+
+  .whatarewe .flex_container_leftimg,
+  .whatarewe .flex_container_leftimg:hover {
+    width: 320px;
+    height: 320px;
+    margin-bottom: 20px;
+  }
+
+  .whatarewe h2 {
+    font-size: 34px;
+  }
+
+  .whatarewe h3 {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .whatarewe h4 {
+    font-size: 18px;
+  }
+
+  .whatarewe p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+}
+
+	
+/* 767px Media Query Breakpoint (Small Tablets & Large Phones) */
+@media all and (max-width: 767px) {
+  
+  header {
+    padding: 15px 10px;
+  }
+
+  header h1 {
+    font-size: 36px;
+  }
+
+  header nav ul li {
+    font-size: 16px;
+  }
+
+  header nav ul li a {
+    padding: 10px 8px;
+  }
+
+  .banner img {
+    max-height: 260px;
+    object-fit: cover;
+  }
+
+  .whatarewe .flex_container {
+    padding: 20px 12px;
+  }
+
+  .whatarewe .flex_container_left,
+  .whatarewe .flex_container_right {
+    max-width: 100%;
+  }
+
+  .whatarewe .flex_container_leftimg,
+  .whatarewe .flex_container_leftimg:hover {
+    width: 260px;
+    height: 260px;
+    margin-bottom: 18px;
+  }
+
+  .whatarewe h2 {
+    font-size: 28px;
+  }
+
+  .whatarewe h3 {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .whatarewe h4 {
+    font-size: 17px;
+  }
+
+  .whatarewe p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+
+	
+/* 575px Media Query Breakpoint (Mobile Phones) */
+@media all and (max-width: 575px) {
+  
+  header {
+    padding: 15px 8px;
+  }
+
+  header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  /* Stack navigation links vertically so they don't wrap awkwardly */
+  header nav ul li {
+    display: block;
+    width: 100%;
+    font-size: 16px;
+  }
+
+  header nav ul li a {
+    padding: 8px 10px;
+  }
+
+  .banner img {
+    max-height: 200px;
+    object-fit: cover;
+  }
+
+  .whatarewe .flex_container {
+    padding: 18px 10px;
+  }
+
+  .whatarewe .flex_container_leftimg,
+  .whatarewe .flex_container_leftimg:hover {
+    width: 220px;
+    height: 220px;
+    margin-bottom: 15px;
+  }
+
+  .whatarewe h2 {
+    font-size: 24px;
+  }
+
+  .whatarewe h3 {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .whatarewe h4 {
+    font-size: 16px;
+  }
+
+  .whatarewe p {
+    font-size: 14px;
+    line-height: 1.6;
+    word-break: break-word;
+  }
+}
+
+/* 380px Media Query Breakpoint (Extra Small Phones) */
+@media all and (max-width: 380px) {
+  
+  header {
+    padding: 12px 6px;
+  }
+
+  header h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
+  }
+
+  header nav ul li {
+    font-size: 14px;
+  }
+
+  header nav ul li a {
+    padding: 6px 8px;
+  }
+
+  .banner img {
+    max-height: 160px;
+    object-fit: cover;
+  }
+
+  .whatarewe .flex_container {
+    padding: 15px 8px;
+  }
+
+  .whatarewe .flex_container_leftimg,
+  .whatarewe .flex_container_leftimg:hover {
+    width: 180px;
+    height: 180px;
+    margin-bottom: 12px;
+  }
+
+  .whatarewe h2 {
+    font-size: 20px;
+  }
+
+  .whatarewe h3 {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .whatarewe h4 {
+    font-size: 15px;
+  }
+
+  .whatarewe p {
+    font-size: 13px;
+    line-height: 1.5;
+    word-break: break-word;
+  }
+}
+
+	
+	
+	
+
+</style>
+</head>
+
+<body>
+	
+<section>
+	<div class="container">
+	<header>
+		
+		<h1> BRAINTECH</h1>
+		
+		<nav>
+	<ul>
+	<li><a href="../index.html">HOME</a></li>	
+<li><a href="../Form/oeka (2).html">FAQ</a></li>	
+<li><a href="about us.html">ABOUT US</a></li>
+<li><a href="../placement/index.html">PLACEMENT</a></li>
+
+		
+</ul>
+</nav>
+		
+		</header>
+	
+	
+	
+	
+	</div>
+	</section><!--header section ends here-->	
+
+<section class="aboutus_banner">
+<div class="container">
+<div class="banner">
+	
+<img src="PIC/Untitled design.webp" alt=""/>	
+	
+</div>	
+	
+	
+	
+</div>	
+	
+	
+</section>	<!--aboutus_banner part ends here-->
+	
+<section class="whatarewe">
+<div class="container">
+<div class="flex_container">
+<div class="flex_container_left">
+	
+<div class="flex_container_leftimg"></div>	
+	
+</div>	
+	
+	
+	
+	
+<div class="flex_container_right">	
+<h2> WHO WE ARE</h2>	
+<h3><b>BRAINTECH COMPUTER ACADEMY</b> is a leading institute dedicated to providing quality computer education and skill development training. Our mission is to empower students with the knowledge and practical skills  required to succeed in today’s competitive world.</h3><br>
+	<h4>CONTACT US TO KNOW MORE</h4><br><br>
+<p>Email Us:-mrigankamanna@gmail.com &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Call Us:-9775145199, 8535831526</p>
+	</div>
+	</div>
+</div>	
+</section><!--whatarewe section ends here-->	
+	
+	
+	
+</body>
+</html>

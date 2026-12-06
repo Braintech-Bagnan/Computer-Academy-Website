@@ -1,0 +1,1267 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+	
+<style>
+	
+body, html{
+	width:100%;
+	height:100%;
+	background-color: #E8E7FE;
+	
+}
+
+*{ 
+	padding:0; margin:0; box-sizing:border-box;
+}
+
+.container{
+	max-width:1920px; height:auto; padding:0;margin:0 auto;
+}
+img{
+	max-width:100%;
+	height:auto;
+}
+
+.clear{
+	clear:both;
+}
+.announcementbar{
+	padding:30px 0;
+	background-color:#000;
+	
+}
+.announceflex{
+	display:flex;
+	justify-content:space-around;
+	align-items:center;
+}
+
+.announce_left{
+	max-width:50%;
+}
+.left_flex{
+	display:flex;
+	justify-content:space-around;
+	align-items:center;
+	gap:20px;
+	
+}
+
+.announce_right{
+	max-width:50%;
+}
+
+.announcebox{
+	width:150px;
+	height:50px;
+	border-radius:10px;
+	background-color:#F90;
+	padding:10px;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	text-align:center;
+}
+
+.call {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: white;
+    font-size:20px;
+	font-family:'Trebuchet MS', Arial, Helvetica, sans-serif; 
+}
+
+.call i {
+    font-size: 13px;
+}
+
+.middlepart{
+	padding:10px;
+}
+
+nav{
+	margin: 0 auto;
+}
+
+nav ul{
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	gap:20px;
+	
+}
+
+nav ul li{
+	
+	position: relative;
+	
+}
+
+nav ul li a{
+	text-decoration: none;
+	color:#9A0261;
+	font-size: 25px;
+	letter-spacing: 1.5px;
+	display: flex;
+	align-content: center;
+	font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+	
+}
+		
+nav ul li a:hover{
+	color:#07127C;
+	}
+		
+		
+
+.middlepart_text{
+	
+	padding:10px 0;
+	
+
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    
+}
+
+
+/* Main Section */
+.course-header {
+    background:#CDCBFF;
+    padding: 20px 80px;
+    text-align: center;
+}
+
+.title-box {
+    display: inline-block;
+    background: #111;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    padding: 18px 40px;
+    margin-bottom: 25px;
+}
+
+.breadcrumb {
+    color:#000000;
+    font-size: 16px;
+}
+
+.breadcrumb a {
+    color:#000000;
+    text-decoration: none;
+}
+
+.breadcrumb span {
+    margin: 0 10px;
+}
+
+.breadcrumb .active {
+    color:#000080;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+.cards-container{
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 20PX;
+	gap:20px;
+	
+	
+	justify-content: center;
+	
+}
+
+.cards {
+    display: flex;
+   flex-wrap: wrap;
+	gap:30px;
+	
+}
+
+.card {
+    width: 250px;
+    background: white;
+    padding: 15px;
+    text-decoration: none;
+    color: #222;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px #ccc;
+	
+	
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card img:hover{
+	
+	transform:scale(0.3);
+	transition: 2s ease;
+}
+
+
+.card h3 {
+    margin-top: 10px;
+	text-align: center;
+}
+
+
+/* Details */
+.details {
+    display: none;
+    margin-top: 40px;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px #ccc;
+}
+
+
+/* Click করলে details দেখাবে */
+.details:target {
+    display: block;
+}
+
+.details h2 {
+    margin-bottom: 15px;
+	
+}
+
+.details p {
+    line-height: 1.7;
+}
+
+.close {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 18px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+
+
+footer{
+	padding: 30px;
+	background: #E2F3F7;
+}
+.footer_flex{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.footer_flex_left{
+	max-width: 30%;
+}
+.footer_flex_left h1{
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+	font-size: 25px;
+	color: #000000;
+	text-align: center;
+}
+.footer_flex_left p{
+	font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+	font-size: 15px;
+	color: #0415B9;
+	text-align: center;
+}
+.footer_flex_right{
+	max-width: 60%;
+}
+
+
+.footer_flex_right p{
+	font-size: 10px;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	color: #000000;
+	text-align: right;
+	padding-top: 12%;
+}
+
+.footer_nav{
+	
+}
+.footer_nav_links{
+	list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap; /* Wraps links on mobile */
+  justify-content: center;
+  gap:20px;
+}
+.footer_nav_links a{
+	color:#051564;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.2s ease;
+  font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	
+}
+.footer_nav_links a:hover{
+	color:deeppink;
+}
+
+	
+@media screen and (max-width: 1200px) {
+    .container {
+        max-width: 1140px;
+        padding: 0px 20px;
+    }
+
+    .announcementbar {
+        padding: 20px 0px;
+    }
+
+    .announceflex {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .announce_left,
+    .announce_right {
+        max-width: 1000px;
+    }
+
+    .call {
+        font-size: 18px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+
+    .course-header {
+        padding: 20px 30px;
+    }
+
+    .title-box {
+        font-size: 26px;
+        padding: 15px 30px;
+        margin-bottom: 18px;
+    }
+
+    .breadcrumb {
+        font-size: 14px;
+    }
+
+    .cards-container {
+        max-width: 960px;
+        padding: 20px;
+    }
+
+    .cards {
+        gap: 20px;
+    }
+
+    .card {
+        width: 280px;
+        padding: 15px;
+    }
+
+    .card img {
+        width: 250px;
+        height: 170px;
+    }
+
+    .details {
+        margin-top: 30px;
+        padding: 20px;
+    }
+
+    .footer_flex {
+        max-width: 960px;
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .footer_flex_left,
+    .footer_flex_right {
+        max-width: 800px;
+    }
+
+    .footer_nav_links {
+        gap: 20px;
+    }
+
+    .footer_flex_right p {
+        text-align: center;
+        padding-top: 20px;
+    }
+}	
+	
+	
+
+	
+
+/* ========== 991px BREAKPOINT ========== */
+
+@media screen and (max-width: 991px) {
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 20px;
+    }
+
+    .announcementbar,
+    .middlepart,
+    .course-header,
+    footer {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .announce_left,
+    .announce_right {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    nav {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 18px;
+    }
+
+    .cards-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .card {
+        width: calc((100% - 40px) / 3);
+        max-width: 280px;
+        flex: 0 0 calc((100% - 40px) / 3);
+    }
+
+    .card img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+    }
+
+    .details {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Footer */
+
+    .footer_flex {
+        width: 100%;
+        max-width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .footer_flex_left,
+    .footer_flex_right {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .footer_nav_links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .footer_flex_right p {
+        text-align: center;
+        padding-top: 20px;
+    }
+
+}
+
+
+
+/* ========== 767px BREAKPOINT ========== */
+
+@media screen and (max-width: 767px) {
+
+    .left_flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .call {
+        font-size: 14px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .title-box {
+        font-size: 22px;
+        padding: 12px 20px;
+    }
+
+    .breadcrumb {
+        font-size: 13px;
+    }
+
+    .cards-container {
+        padding: 15px;
+    }
+
+    .cards {
+        gap: 15px;
+    }
+
+    .card {
+        width: calc((100% - 15px) / 2);
+        flex: 0 0 calc((100% - 15px) / 2);
+        max-width: 280px;
+        padding: 10px;
+    }
+
+    .card img {
+        height: 130px;
+    }
+
+    .card h3 {
+        font-size: 15px;
+    }
+
+    .details {
+        padding: 18px;
+    }
+
+    footer {
+        padding: 20px 15px;
+    }
+
+    .footer_flex_left h1 {
+        font-size: 21px;
+    }
+
+    .footer_flex_left p {
+        font-size: 14px;
+    }
+
+    .footer_nav_links {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .footer_nav_links a {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    .footer_flex_right p {
+        font-size: 11px;
+        text-align: center;
+    }
+
+}
+
+	
+
+/* ========== 575px BREAKPOINT ========== */
+
+@media screen and (max-width: 575px) {
+
+    /* Announcement Bar */
+
+    .announcementbar {
+        padding: 15px 0;
+    }
+
+    .announcebox {
+        width: 140px;
+        padding: 8px;
+    }
+
+    .left_flex h1 {
+        font-size: 15px !important;
+        text-align: center;
+    }
+
+    .call {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    /* Navigation */
+
+    .middlepart {
+        padding: 8px 0;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 15px;
+    }
+
+    /* Course Header */
+
+    .course-header {
+        padding: 18px 10px;
+    }
+
+    .title-box {
+        font-size: 19px;
+        padding: 12px 15px;
+    }
+
+    .breadcrumb {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .breadcrumb span {
+        margin: 0 3px;
+    }
+
+    /* Course Cards */
+
+    .cards-container {
+        padding: 15px 10px;
+    }
+
+    .cards {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+        flex: 0 0 100%;
+        padding: 12px;
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .card h3 {
+        font-size: 17px;
+    }
+
+    /* Course Details */
+
+    .details {
+        width: 100%;
+        padding: 15px;
+        margin-top: 20px;
+    }
+
+    .details h2 {
+        font-size: 19px;
+    }
+
+    .details p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 20px 10px;
+    }
+
+    .footer_flex {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer_flex_left,
+    .footer_flex_right {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .footer_flex_left h1 {
+        font-size: 19px;
+    }
+
+    .footer_flex_left p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .footer_nav_links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .footer_nav_links a {
+        font-size: 12px;
+    }
+
+    .footer_flex_right p {
+        font-size: 10px;
+        text-align: center;
+        padding-top: 12px;
+    }
+
+}
+
+
+/* ========== 380px BREAKPOINT ========== */
+
+@media screen and (max-width: 380px) {
+
+    /* Announcement Bar */
+
+    .announcementbar {
+        padding: 12px 0;
+    }
+
+    .announcebox {
+        width: 125px;
+        padding: 7px;
+        font-size: 12px;
+    }
+
+    .left_flex {
+        gap: 10px;
+    }
+
+    .call {
+        font-size: 11px;
+        flex-wrap: wrap;
+        text-align: center;
+        gap: 5px;
+    }
+
+    /* Navigation */
+
+    .middlepart {
+        padding: 8px 0;
+    }
+
+    nav ul {
+        gap: 9px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    /* Course Header */
+
+    .course-header {
+        padding: 15px 8px;
+    }
+
+    .title-box {
+        font-size: 16px;
+        padding: 10px 12px;
+    }
+
+    .breadcrumb {
+        font-size: 10px;
+        line-height: 1.8;
+    }
+
+    /* Course Cards */
+
+    .cards-container {
+        padding: 12px 8px;
+    }
+
+    .cards {
+        gap: 12px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 290px;
+        flex: 0 0 100%;
+        padding: 10px;
+    }
+
+    .card img {
+        width: 100%;
+        height: 155px;
+        object-fit: cover;
+    }
+
+    .card h3 {
+        font-size: 15px;
+        margin: 10px 0;
+    }
+
+    /* Course Details */
+
+    .details {
+        padding: 12px;
+        margin-top: 15px;
+    }
+
+    .details h2 {
+        font-size: 17px;
+    }
+
+    .details p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 18px 8px;
+    }
+
+    .footer_flex {
+        gap: 15px;
+    }
+
+    .footer_flex_left h1 {
+        font-size: 17px;
+    }
+
+    .footer_flex_left p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .footer_nav_links {
+        gap: 10px;
+    }
+
+    .footer_nav_links a {
+        font-size: 11px;
+    }
+
+    .footer_flex_right p {
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+}
+
+
+
+	
+</style>	
+	
+	
+<body>
+
+<section class="announcementbar">
+
+<div class="container">
+
+<div class="announceflex">
+
+<div class="announce_left">
+
+<div class="left_flex">
+
+<div class="announcebox">
+<p style="font-family:'Trebuchet MS', Arial, Helvetica, sans-serif; font-size:15px;">Admission open for 2026-2027</p>
+</div><!--box ends here-->
+
+<h1 style="color:#FFF; font-size:18px; font-family:'Trebuchet MS', Arial, Helvetica, sans-serif;transform:scaleY(1.2);">Free Career Councelling Available</h1>
+
+</div><!--leftflex part ends here-->
+
+</div><!--announce_left ends here-->
+
+<div class="announce_right">
+
+<div class="call">
+    <i class="fa-solid fa-phone"></i>
+    <span>Call: +919775145199 / 8001415272</span>
+</div>
+
+
+</div><!--announce_right ends here-->
+
+</div><!--announceflex ends here-->
+
+</div><!--announcement bar ends here-->
+
+</section>
+
+<section class="middlepart">
+
+<div class="container">
+<div class="middlepart_text">
+
+        <nav>
+				
+				<ul>
+				
+				<li><a href="../index.html">HOME</a></li>
+				<li><a href="../Form/oeka (2).html">FAQ</a></li>
+				<li><a href="../ABOUT US/about us.html">ABOUT US</a></li>
+				<li><a href="../placement/index.html">PLACEMENT</a></li>	
+				
+				</ul>
+				
+				
+				</nav>
+    </div>
+
+</div><!--container part ends here-->
+
+</section>
+
+<section class="course-header">
+
+    <div class="title-box">
+        SHORT TERM COURSES
+    </div>
+
+    <div class="breadcrumb">
+        <a href="#">Courses</a>
+        <span>➜</span>
+
+        <a href="#">Certificate Courses</a>
+        <span>➜</span>
+
+        <span class="active">Short Term Courses</span>
+    </div>
+
+</section>
+
+
+
+<section>
+	<div class="cards-container">
+
+		<div class="cards">
+		<!-- 1 Picture -->
+    
+        <a href="#pic1" class="card">
+            <img src="pic/1.webp" alt="CCA">
+            <h3>CCA</h3>
+        </a>
+
+			
+		 <!-- 2 Picture -->
+		
+        <a href="#pic2" class="card">
+            <img src="pic/2.webp" alt="Advance Excel">
+            <h3>Advance Excel</h3>
+        </a>
+
+		<!--3 Picture -->
+			
+        <a href="#pic3" class="card">
+            <img src="pic/3.webp" alt="It Smart">
+            <h3>It Smart</h3>
+        </a>
+
+		
+		
+		 <!-- 4 Picture -->
+		
+        <a href="#pic4" class="card">
+            <img src="pic/4.webp" alt="Web Smart">
+            <h3>Web Smart</h3>
+        </a>
+
+		
+		 <!-- 5 Picture -->
+		
+        <a href="#pic5" class="card">
+            <img src="pic/5.webp" alt="Tally prime with GST">
+            <h3>Tally prime with GST</h3>
+        </a>
+
+		
+		 <!-- 6 Picture -->
+		
+        <a href="#pic6" class="card">
+            <img src="pic/6.webp" alt="PC Smart">
+            <h3>PC Smart</h3>
+        </a>
+
+	
+			<!-- 7 Picture -->
+		
+        <a href="#pic7" class="card">
+            <img src="pic/7.webp" alt="Photoshop">
+            <h3>Photoshop</h3>
+        </a>
+
+		
+		
+			 <!-- 8 Picture -->
+		
+        <a href="#pic8" class="card">
+            <img src="pic/8.webp" alt="e-Filing">
+            <h3>e-Filing</h3>
+        </a>
+
+		
+		
+			
+			
+			
+			
+			
+			
+		</div>	
+	
+	<!-- Details 1 -->
+		<div id="pic1" class="details">
+        <h2>CCA Details</h2>
+        <p>
+            Course Duration: 3 months;<br>
+            Topic: Typing, Wordpad, Paint, Coumputer Fundamantal & Windows, Ms Word, Ms Excel, Ms Powerpoint, Internet. 
+        </p> 
+           
+        
+        <a href="#" class="close">Close</a>
+    </div>
+	
+    
+		
+		
+		
+		
+	<!-- Details 2 -->
+    <div id="pic2" class="details">
+        <h2> Advance Excel Details</h2>
+        <p>
+            Course Duration: 6 months;<br>
+            Topic: Advance Excel.
+        </p> 
+           
+        
+        <a href="#" class="close">Close</a>
+    </div>
+		
+		
+		
+		
+	<!-- Details 3 -->
+    <div id="pic3" class="details">
+        <h2>It Smart Details</h2>
+        <p>
+            Course Duration: 6 months;<br>
+            Topic: Audacity, Photoshop, Flask.
+        </p> 
+           
+        
+        <a href="#" class="close">Close</a>
+    </div>
+		
+		
+		
+		
+		
+	<!-- Details 4 -->
+    <div id="pic4" class="details">
+        <h2>Web Smart Details</h2>
+        <p>
+            Course Duration: 6 months;<br>
+            Topic:HTML, CSS, Dreamweaver.
+        </p> 
+           
+        
+        <a href="#" class="close">Close</a>
+    </div>
+		
+		
+		
+		
+		
+		
+		
+		
+	<!-- Details 5 -->
+    <div id="pic5" class="details">
+        <h2>Tally prime with GST Details</h2>
+        <p>
+            Course Duration: 6 months;<br>
+            Topic: Accounting Concept, Tally Prime, GST.
+        </p> 
+           
+        
+        <a href="#" class="close">Close</a>
+    </div>
+		
+		
+		
+		
+		
+		
+		
+	<!-- Details 6 -->
+    <div id="pic6" class="details">
+        <h2>PC Smart Details</h2>
+        <p>
+            Course Duration: 6 months;<br>
+            Topic:
+        </p> 
+           
+        
+        <a href="#" class="close">Close</a>
+    </div>
+			
+	
+		
+		 
+		
+		
+	<!-- Details 7 -->
+    <div id="pic7" class="details">
+        <h2>Photoshop Details</h2>
+        <p>
+            Course Duration: 6 months;<br>
+            Topic: Photoshop.
+        </p> 
+           
+        
+        <a href="#" class="close">Close</a>
+    </div>
+		
+		
+		
+		
+		
+		
+		
+	<!-- Details 8 -->
+    <div id="pic8" class="details">
+        <h2>e-Filing Details</h2>
+        <p>
+            Course Duration: 6 months;<br>
+            Topic: e-Filing.
+        </p> 
+           
+        
+        <a href="#" class="close">Close</a>
+    </div>
+		
+		
+		
+
+</div>
+</section>
+
+
+	
+	
+<!-- Footer -->
+
+<footer>
+    <div class="footer_flex">
+
+        <div class="footer_flex_left">
+            <h1>ADDRESS:-</h1>
+            <p>
+                Santosh Bhavan, 4TH Floor<br>
+                Near PNB Bank,<br>
+                Bagnan Bus Stand, Bagnan,<br>
+                Howrah-711303, West Bengal
+            </p>
+        </div>
+
+        <div class="footer_flex_right">
+
+            <nav class="footer_nav">
+                <ul class="footer_nav_links">
+                    <li><a href="../graphics/desgn.html">GRAPHIC & WEB DESIGN</a></li>
+                    <li><a href="../hardware html/hardware.html">HARDWARE & NETWORKING</a></li>
+                    <li><a href="../FA/fa desgn..html">FINANCIAL ACCOUNTING</a></li>
+                    <li><a href="index.html">SHORT COURSE</a></li>
+                </ul>
+            </nav>
+
+            <p>© 2026 BRAINTECH Computer Academy. All Rights Reserved.</p>
+
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
