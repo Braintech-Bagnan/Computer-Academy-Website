@@ -1,0 +1,1221 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Untitled Document</title>
+	
+	
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+	
+
+	
+	<style>
+		
+	body{
+	background-color:#e8e7fe;
+}
+
+.clear{
+	clear: both;
+}
+img{
+	width: 100%;
+	height: auto;
+}
+
+*{
+	padding: 0px; margin: 0px; box-sizing: border-box; outline: 0px;
+}
+.container{
+	max-width: 1920px; height: auto; padding: 0px; margin: 0px auto;
+}
+
+		.banner-container{
+			max-width: 1920px;
+			
+		}
+		
+		.banner{
+			opacity: 65%;
+		}
+		
+		
+		
+header{
+	width: 100%;
+	height:auto;
+	
+	background-color:#8AC9DC;
+}
+		
+		
+		
+		
+		
+nav{
+	
+	
+	margin: 0 auto;
+}
+
+nav ul{
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	gap:20px;
+	
+}
+
+nav ul li{
+	
+	position: relative;
+	
+}
+
+nav ul li a{
+	text-decoration: none;
+	color:#9A0261;
+	font-size: 25px;
+	letter-spacing: 1.5px;
+	display: flex;
+	align-content: center;
+	font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+	
+}
+		
+nav ul li a:hover{
+	color:#07127C;
+	background-color: #CDCBFF;
+	}
+		
+		
+		.coursesbox{
+	background:#E8E7FE;
+	padding: 20px;
+}
+
+.box-container {
+  display: flex;
+  gap: 5px; /* Controls the spacing between boxes */
+  max-width: 100%;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  box-sizing: border-box;
+justify-content: space-evenly;
+}
+
+.box {
+  width:350px;
+  min-height:30px;/* Makes all 4 boxes equal width */
+  display: flex;
+  flex-direction:column; /* Stacks contents inside the box vertically */
+  justify-content:space-between; /* Pushes the button to the bottom */
+  gap:15px;
+  padding: 20px;
+  padding-bottom: 20px;
+  border: 1px solid #ccc;
+  box-shadow:0px 10px 20px rgba(0,0,0,0.4); 
+  border-radius: 15px;
+  background-color: #f9f9f9;
+  text-align: center;
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover { 
+  transform: scale(1.1); 
+  z-index: 2; 
+  cursor: pointer; 
+}
+.box img{
+	width: 300px;
+	height: 200px;
+	border-radius: 15px;
+}
+
+.faculty-glyphic-regular {
+  font-family: "Faculty Glyphic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.box h3{
+	font-family:"Faculty Glyphic", sans-serif;
+	font-size:30px;
+	color:#A54500;
+	padding-top: 10px;
+}
+
+.radley-regular {
+  font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.box p{
+	font-family:"Radley", serif;
+	font-size: 20px;
+	color:#000000;
+	padding-top: 10px;
+	
+}
+		
+		
+		
+	
+.our {
+	border-top: 2px solid #9A0261;
+	border-left:none;
+	border-bottom: none;
+	border-right: none;
+	margin: 20px 100px;
+
+}
+
+
+.our legend{
+	padding: 0 20px;
+	text-align: center;
+	font-family:Gill Sans MT;
+	font-size: 40px;
+	color:#000080;
+}
+
+.owl-container{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+}
+
+.owl-carousel .item{
+    background:#DCCB5C;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+	
+}
+
+.owl-carousel .item img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    display:block;
+}
+
+.caption{
+    padding:15px;
+    text-align:center;
+    font-size:25px;
+    font-weight:bold;
+	color:#000080;
+	font-family:Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+}
+
+.owl-nav button{
+    position:absolute;
+    top:45%;
+    transform:translateY(-50%);
+    width:45px;
+    height:45px;
+    background:#0413A3 !important;
+    color:#fff !important;
+    border-radius:50% !important;
+    font-size:30px !important;
+}
+
+.owl-nav .owl-prev{
+    left:-20px;
+}
+
+.owl-nav .owl-next{
+    right:-20px;
+}
+
+.owl-dots{
+    margin-top:15px;
+}		
+		
+		
+			footer{
+	padding: 30px;
+	background: #E2F3F7;
+}
+.footer_flex{
+	display: flex;
+	justify-content: space-around;
+	align-items: flex-start;
+}
+.footer_flex_left{
+	max-width: 30%;
+}
+.footer_flex_left h1{
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+	font-size: 25px;
+	color: #000000;
+	text-align: center;
+}
+.footer_flex_left p{
+	font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+	font-size: 15px;
+	color: #0415B9;
+	text-align: center;
+}
+.footer_flex_right{
+	max-width: 60%;
+}
+
+
+.footer_flex_right p{
+	font-size: 10px;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	color: #000000;
+	text-align: right;
+	padding-top: 12%;
+}
+
+
+.footer_nav_links{
+	list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap; /* Wraps links on mobile */
+  justify-content: center;
+  gap: 30px;
+}
+.footer_nav_links a{
+	color:#051564;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.2s ease;
+  font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	
+}
+.footer_nav_links a:hover{
+	color:deeppink;
+}
+		
+@media (max-width: 1200px) {
+  /* Navigation adjustments */
+  nav ul {
+    gap: 15px;
+    padding: 10px 20px;
+  }
+
+  nav ul li a {
+    font-size: 20px;
+  }
+
+  /* Course boxes spacing and sizing */
+  .box-container {
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  .box {
+    width: 310px;
+  }
+
+  .box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .box h3 {
+    font-size: 26px;
+  }
+
+  .box p {
+    font-size: 18px;
+  }
+
+  /* Fieldset / Section Heading */
+  .our {
+    margin: 20px 40px;
+  }
+
+  .our legend {
+    font-size: 32px;
+  }
+
+  /* Owl Carousel adjustments so nav arrows don't overflow */
+  .owl-container {
+    width: 88%;
+    margin: 35px auto;
+  }
+
+  .owl-carousel .item img {
+    height: 250px;
+  }
+
+  .caption {
+    font-size: 20px;
+  }
+
+  .owl-nav .owl-prev {
+    left: -12px;
+  }
+
+  .owl-nav .owl-next {
+    right: -12px;
+  }
+
+  /* Footer adjustments */
+  .footer_flex {
+    gap: 20px;
+  }
+
+  .footer_flex_left {
+    max-width: 35%;
+  }
+
+  .footer_flex_right {
+    max-width: 65%;
+  }
+
+  .footer_nav_links {
+    gap: 18px;
+  }
+}
+		
+		
+@media (max-width: 1199px) {
+  /* Navigation bar */
+  nav ul {
+    gap: 15px;
+    padding: 10px 15px;
+  }
+
+  nav ul li a {
+    font-size: 20px;
+    letter-spacing: 1px;
+  }
+
+  /* Course cards */
+  .box-container {
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  .box {
+    width: 300px;
+    padding: 15px;
+  }
+
+  .box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .box h3 {
+    font-size: 26px;
+  }
+
+  .box p {
+    font-size: 18px;
+  }
+
+  /* Section heading fieldset */
+  .our {
+    margin: 20px 40px;
+  }
+
+  .our legend {
+    font-size: 32px;
+  }
+
+  /* Owl Carousel */
+  .owl-container {
+    width: 88%;
+    margin: 35px auto;
+  }
+
+  .owl-carousel .item img {
+    height: 250px;
+  }
+
+  .caption {
+    font-size: 20px;
+    padding: 12px;
+  }
+
+  .owl-nav button {
+    width: 38px;
+    height: 38px;
+    font-size: 24px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -12px;
+  }
+
+  .owl-nav .owl-next {
+    right: -12px;
+  }
+
+  /* Footer */
+  .footer_flex {
+    gap: 20px;
+  }
+
+  .footer_flex_left {
+    max-width: 35%;
+  }
+
+  .footer_flex_left h1 {
+    font-size: 22px;
+  }
+
+  .footer_flex_left p {
+    font-size: 14px;
+  }
+
+  .footer_flex_right {
+    max-width: 65%;
+  }
+
+  .footer_nav_links {
+    gap: 16px;
+  }
+
+  .footer_nav_links a {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 991px) {
+  /* Navigation bar */
+  nav ul {
+    gap: 12px;
+    padding: 8px 10px;
+    flex-wrap: wrap;
+  }
+
+  nav ul li a {
+    font-size: 18px;
+    padding: 5px 8px;
+  }
+
+  /* Course cards - fit two side-by-side cleanly on tablets */
+  .coursesbox {
+    padding: 15px;
+  }
+
+  .box-container {
+    gap: 15px;
+  }
+
+  .box {
+    width: 45%;
+    min-width: 260px;
+    padding: 15px;
+  }
+
+  .box:hover {
+    transform: scale(1.03); /* Lighter hover zoom so cards don't overlap on tablets */
+  }
+
+  .box img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+
+  .box h3 {
+    font-size: 24px;
+  }
+
+  .box p {
+    font-size: 16px;
+  }
+
+  /* Section heading fieldset */
+  .our {
+    margin: 20px 25px;
+  }
+
+  .our legend {
+    font-size: 28px;
+    padding: 0 12px;
+  }
+
+  /* Owl Carousel */
+  .owl-container {
+    width: 90%;
+    margin: 25px auto;
+  }
+
+  .owl-carousel .item img {
+    height: 220px;
+  }
+
+  .caption {
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .owl-nav button {
+    width: 34px;
+    height: 34px;
+    font-size: 20px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -10px;
+  }
+
+  .owl-nav .owl-next {
+    right: -10px;
+  }
+
+  /* Footer - stack address and links cleanly */
+  .footer_flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer_flex_left,
+  .footer_flex_right {
+    max-width: 100%;
+  }
+
+  .footer_nav_links {
+    gap: 15px;
+  }
+
+  .footer_flex_right p {
+    text-align: center;
+    padding-top: 15px;
+  }
+}
+		
+		
+@media (max-width: 767px) {
+  /* Navigation bar - stack or wrap cleanly for mobile */
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+  }
+
+  nav ul li a {
+    font-size: 17px;
+    letter-spacing: 1px;
+    padding: 6px 12px;
+  }
+
+  /* Course cards - full width single column */
+  .coursesbox {
+    padding: 15px 10px;
+  }
+
+  .box-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .box {
+    width: 100%;
+    max-width: 380px;
+    min-width: unset;
+    padding: 15px;
+  }
+
+  .box:hover {
+    transform: none; /* Prevents awkward zoom on touch screens */
+  }
+
+  .box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .box h3 {
+    font-size: 22px;
+  }
+
+  .box p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  /* Section heading fieldset */
+  .our {
+    margin: 15px 15px;
+  }
+
+  .our legend {
+    font-size: 22px;
+    padding: 0 10px;
+  }
+
+  /* Owl Carousel - keeps arrows inside the screen */
+  .owl-container {
+    width: 85%;
+    margin: 20px auto;
+  }
+
+  .owl-carousel .item img {
+    height: 200px;
+  }
+
+  .caption {
+    font-size: 17px;
+    padding: 10px;
+  }
+
+  .owl-nav button {
+    width: 30px;
+    height: 30px;
+    font-size: 18px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -15px;
+  }
+
+  .owl-nav .owl-next {
+    right: -15px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 20px 15px;
+  }
+
+  .footer_flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .footer_flex_left,
+  .footer_flex_right {
+    max-width: 100%;
+  }
+
+  .footer_flex_left h1 {
+    font-size: 20px;
+  }
+
+  .footer_flex_left p {
+    font-size: 14px;
+  }
+
+  .footer_nav_links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer_nav_links a {
+    font-size: 14px;
+  }
+
+  .footer_flex_right p {
+    text-align: center;
+    padding-top: 12px;
+    font-size: 11px;
+  }
+}
+		
+		
+	@media (max-width: 575px) {
+  /* Banner - ensure minimum visibility on tiny screens */
+  .banner img {
+    min-height: 120px;
+    object-fit: cover;
+  }
+
+  /* Navigation bar - compact & easy to tap */
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 0;
+  }
+
+  nav ul li a {
+    font-size: 15px;
+    letter-spacing: 0.8px;
+    padding: 5px 10px;
+  }
+
+  /* Course cards - fit narrow 320px-480px screens cleanly */
+  .coursesbox {
+    padding: 12px 8px;
+  }
+
+  .box-container {
+    gap: 15px;
+  }
+
+  .box {
+    width: 95%;
+    max-width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.3);
+  }
+
+  .box img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  .box h3 {
+    font-size: 20px;
+    padding-top: 6px;
+  }
+
+  .box p {
+    font-size: 14px;
+    line-height: 1.45;
+    padding-top: 6px;
+  }
+
+  /* Section heading fieldset */
+  .our {
+    margin: 12px 10px;
+  }
+
+  .our legend {
+    font-size: 18px;
+    padding: 0 8px;
+  }
+
+  /* Owl Carousel - prevent edge clipping on small phones */
+  .owl-container {
+    width: 82%;
+    margin: 15px auto;
+  }
+
+  .owl-carousel .item img {
+    height: 170px;
+  }
+
+  .caption {
+    font-size: 15px;
+    padding: 8px;
+  }
+
+  .owl-nav button {
+    width: 28px;
+    height: 28px;
+    font-size: 16px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -14px;
+  }
+
+  .owl-nav .owl-next {
+    right: -14px;
+  }
+
+  .owl-dots {
+    margin-top: 10px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 18px 10px;
+  }
+
+  .footer_flex {
+    gap: 12px;
+  }
+
+  .footer_flex_left h1 {
+    font-size: 18px;
+  }
+
+  .footer_flex_left p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .footer_nav_links {
+    gap: 8px;
+  }
+
+  .footer_nav_links a {
+    font-size: 13px;
+  }
+
+  .footer_flex_right p {
+    font-size: 10px;
+    padding-top: 10px;
+  }
+}
+	
+@media (max-width: 380px) {
+  /* Banner */
+  .banner img {
+    min-height: 100px;
+    object-fit: cover;
+  }
+
+  /* Navigation bar - compact for narrow screens */
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 0;
+  }
+
+  nav ul li a {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    padding: 4px 8px;
+  }
+
+  /* Course cards */
+  .coursesbox {
+    padding: 10px 6px;
+  }
+
+  .box-container {
+    gap: 12px;
+  }
+
+  .box {
+    width: 96%;
+    padding: 10px;
+    border-radius: 10px;
+    gap: 8px;
+  }
+
+  .box img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .box h3 {
+    font-size: 18px;
+    padding-top: 4px;
+  }
+
+  .box p {
+    font-size: 13px;
+    line-height: 1.4;
+    padding-top: 4px;
+  }
+
+  /* Section heading fieldset - prevents text overflow on 320px screens */
+  .our {
+    margin: 10px 6px;
+  }
+
+  .our legend {
+    font-size: 15px;
+    padding: 0 6px;
+  }
+
+  /* Owl Carousel */
+  .owl-container {
+    width: 80%;
+    margin: 12px auto;
+  }
+
+  .owl-carousel .item img {
+    height: 145px;
+  }
+
+  .caption {
+    font-size: 14px;
+    padding: 6px;
+  }
+
+  .owl-nav button {
+    width: 24px;
+    height: 24px;
+    font-size: 14px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -12px;
+  }
+
+  .owl-nav .owl-next {
+    right: -12px;
+  }
+
+  .owl-dots {
+    margin-top: 8px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 15px 8px;
+  }
+
+  .footer_flex {
+    gap: 10px;
+  }
+
+  .footer_flex_left h1 {
+    font-size: 16px;
+  }
+
+  .footer_flex_left p {
+    font-size: 12px;
+    line-height: 1.35;
+  }
+
+  .footer_nav_links {
+    gap: 6px;
+  }
+
+  .footer_nav_links a {
+    font-size: 12px;
+  }
+
+  .footer_flex_right p {
+    font-size: 9px;
+    padding-top: 8px;
+    line-height: 1.3;
+  }
+}
+		
+	
+	
+	</style>
+	
+	
+</head>
+
+<body>
+	
+	<section class="banner">
+		<div class="banner-container">
+		<img src="pic1.webp" alt=""/>
+		</div>
+		
+	</section>
+	
+	<section class="navbar">
+		
+		<div class="container">
+		
+		<div class="nav">
+			
+			
+			<nav>
+				
+				<ul>
+				
+				<li><a href="../index.html">HOME</a></li>
+				<li><a href="../Form/oeka (2).html">FAQ</a></li>
+				<li><a href="../ABOUT US/about us.html">ABOUT US</a></li>
+				<li><a href="../placement/index.html">PLACEMENT</a></li>	
+				
+				</ul>
+				
+				
+				</nav>
+			
+			
+			
+			
+			</div>
+				
+		</div>
+			
+		
+		</section>
+	
+	
+	
+	<section class="coursesbox">
+
+<div class="box-container">	 
+	
+	
+	
+<div class="box">
+<img src="image.webp" alt=""/>
+<h3>Hardware</h3>
+<p>Computer Hardware,<br> Secruity Hardware,<br> BIOS/UEFI,<br> Peripherals installation,<br>Operating system installation (Windows and Linux) and driver management. </p>
+
+</div><!--box end here-->
+	
+<div class="box">
+
+<img src="CompTIA_Network_2B16411825997432926591.webp" alt="">	
+<h3>Networking</h3>
+<p>Network fundamentals,<br>OSI and TCP/IP models,<br> Topologies (LAN, WAN, MAN) and protocols,<br> Switching and Routing.</p>
+	
+</div><!--box end here-->	
+	
+</div><!--box-container ends here-->	
+	
+	
+</section><!--coursesbox ends here-->
+	
+	
+	
+	
+	
+	
+	<section class="our-designing-courses">
+		<div class="container">
+	<fieldset class="our">
+				
+		<legend>Content Tought By Us</legend>
+	
+	</fieldset>
+			</div>
+			</section>	
+			
+		<section class="owl">
+			
+			<div class="owl-container">
+			
+<div class="owl-carousel">
+
+<div class="item">
+<img src="CompTIA-A-Exam-Domains.webp" alt="">
+<div class="caption">COMOPTIA A+</div>
+</div>
+
+<div class="item">
+<img src="image2.webp" alt="">
+<div class="caption">BIOS/UEFI</div>
+</div>
+
+<div class="item">
+<img src="1-8.webp" alt="">
+<div class="caption">Network hardware</div>
+</div>
+
+	<div class="item">
+<img src="image 3.webp" alt="">
+<div class="caption">OSI & TCP/IP</div>
+</div>
+	
+<div class="item">
+<img src="image 2.webp" alt="">
+<div class="caption">transmission media </div>
+</div>
+
+<div class="item">
+<img src="image 4.webp" alt="">
+<div class="caption">Security Hardware</div>
+</div>
+			
+<div class="item">
+<img src="image 5.webp" alt="">
+<div class="caption"> SATA SSD, NVMe </div>
+</div>
+
+<div class="item">
+<img src="image 6.webp" alt="">
+<div class="caption">PC components</div>
+</div>
+	
+	<div class="item">
+<img src="image 7.webp" alt="">
+<div class="caption">Power supply & Cooling</div>
+</div>
+
+
+
+</div>	
+			
+			
+	<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<script>
+$('.owl-carousel').owlCarousel({
+    loop:true,
+    margin:20,
+    nav:true,
+    dots:true,
+    autoplay:true,
+    autoplayTimeout:3000,
+    autoplayHoverPause:true,
+    smartSpeed:800,
+    navText:[
+        '&#10094;',
+        '&#10095;'
+    ],
+    responsive:{
+        0:{
+            items:1
+        },
+        600:{
+            items:2
+        },
+        1000:{
+            items:3
+        }
+    }
+});
+</script>
+		
+			
+			
+			
+	
+	</div>
+	</section>
+	
+	<footer>
+	<div class="footer_flex">
+	<div class="footer_flex_left">
+	<h1>ADDRESS:-</h1>
+	<p>Santosh Bhavan,4TH Floor<br>Near PNB Bank,<br> Bagnan Bus Stand, Bagnan,<br> Howrah-711303, West Bengal</p>
+		</div>	
+		
+	<div class="footer_flex_right">
+	<nav class="footer_nav">
+	<ul class="footer_nav_links">
+	<a href="../graphics/desgn.html">GRAPHIC & WEB DESIGN</a>	
+	<a href="hardware.html">HARDWARE & NETWORKING</a>	
+	<a href="../FA/fa desgn..html">FINANCIAL ACCOUNTING</a>
+	<a href="../shortcoure/index.html">SHORT COURSE</a>
+		
+		</ul>	
+		
+	
+		
+	</nav>	
+		
+	<p>© 2026 BRAINTECH Computer Academy. All Rights Reserved.</p>	
+	</div>
+		
+	</div>
+	
+	
+	
+	</footer>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+</body>
+</html>
