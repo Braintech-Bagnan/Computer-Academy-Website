@@ -1,0 +1,2012 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Iceberg&family=Modern+Antiqua&family=Nova+Oval&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Radley:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Dirt&family=Zen+Dots&display=swap" rel="stylesheet">
+	
+	
+<style>
+	
+body{
+	background:#FFFFFF;
+}
+.clear{
+	clear: both;
+}
+*{
+	padding: 0; margin: auto; box-sizing: border-box; outline: 0px;
+}
+img,video{
+	width: 100%;
+	height: auto;
+}
+.container{
+	width: 100%;
+	max-width: 1920px; 
+	height: auto; 
+	padding: 0px; 
+	margin: auto;
+}
+header{
+	padding: 30px;
+	background:#FEFCFC;
+}
+.header_flex{
+	display: flex;
+	justify-content:space-around;
+	align-items: center;
+	flex-wrap: wrap; /* Allows wrap on smaller mobile screens */
+	gap: 15px;
+}
+.header_flex_left{
+	width: 30%;
+	min-width: 150px;
+}
+.header_flex_left img{
+	max-width: 150px;
+	width: 100%;
+	height: auto;
+}
+.header_flex_right{
+	width:60%;
+}
+.header_flex_right img{
+	width: 19px;
+	height: 20px;
+}
+
+nav{
+	width: 100%;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+ul li {
+  font-size: 20px;
+  font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+}
+
+ul li a {
+  display: block;
+  color:#000000;
+  font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+  text-align: center;
+  padding: 16px 16px;
+  text-decoration:none;
+}
+
+ul li a:hover {
+  color:brown;
+}
+
+.bannar {
+  position: relative;
+  width: 100%;
+  height: 45rem;
+  overflow: hidden;
+}
+
+.slider {
+  width: 500%;
+  height: 100%;
+  display: flex;
+  animation: sliding 20s ease-in-out infinite;
+}
+
+.slide {
+  width: 20%;
+  min-width: 20%;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@keyframes sliding {
+  0%, 15% { transform: translateX(0); }
+  20%, 35% { transform: translateX(-20%); }
+  40%, 55% { transform: translateX(-40%); }
+  60%, 75% { transform: translateX(-60%); }
+  80%, 95% { transform: translateX(-80%); }
+  100% { transform: translateX(-80%); }
+}
+
+.traning{
+	padding: 20px;
+}
+
+.training_box{
+	width: 100%;
+	max-width: 1000px;
+	height: auto;
+	min-height: 400px;
+}
+
+.popularcourses{
+	padding: 0 20px 20px 20px;
+}
+
+.courses h1{
+	font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+	font-size: 40px;
+	text-align: center;
+	padding-top: 20px;
+}
+
+.courses p{
+	font-family:Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+	font-size: 20px;
+	text-align: center;
+	color:blue;
+	padding-top: 10px;
+}
+
+.coursesbox{
+	background:#FFFFFF;
+	padding-top: 20px;
+}
+
+.box-container {
+  display: flex;
+  gap: 20px; 
+  width: 100%;
+  max-width: 1920px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0 10px;
+}
+
+.box {
+  flex: 1 1 300px; /* Instead of fixed width, scales flexibly down to a base size of 300px */
+  max-width: 350px;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column; 
+  justify-content: space-between; 
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.4); 
+  border-radius: 15px;
+  background-color: #f9f9f9;
+  text-align: center;
+  transition: 1s;
+}
+
+.box:hover{
+	transform:scale(1.05); /* Marginally lowered from 1.1 to prevent overflow clipping on small grids */
+	z-index:2;
+	cursor:pointer;
+}
+
+.box img{
+	width: 100%;
+	max-width: 250px;
+	height: 200px;
+	object-fit: cover;
+	border-radius: 15px;
+	margin: 0 auto;
+}
+
+.faculty-glyphic-regular {
+  font-family: "Faculty Glyphic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.box h3{
+	font-family:"Faculty Glyphic", sans-serif;
+	font-size: 25px;
+	color:#A54500;
+	padding-top: 10px;
+}
+
+.radley-regular {
+  font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.box p{
+	font-family:"Radley", serif;
+	font-size: 16px;
+	color:#000000;
+	padding-top: 10px;
+}
+
+.box-btn {
+  padding: 10px 15px;
+  background-color:cadetblue;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 15px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.box-btn:hover {
+  background-color:#090E81;
+  text-decoration: none;
+}
+
+.whychooseus{
+	padding: 55px 20px 20px 20px;
+}
+
+.whychooseus_img{
+	width: 100%;
+	max-width: 1920px;
+	height: auto;
+}
+
+.iceberg-regular {
+  font-family: "Iceberg", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h6{
+	font-family:"Iceberg", sans-serif ;
+	font-size: clamp(30px, 5vw, 50px); /* Dynamically changes font size according to screen size */
+	color:crimson;
+	text-align: center;
+	padding-top: 15px;
+	animation: fadeUp 1s ease-out;
+}
+
+h6:first-child{
+	background:#EFEFC2;
+}
+
+h2{
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+	color:#008FFD;
+	font-size: clamp(24px, 4vw, 40px);
+	text-decoration: underline;
+}
+
+h4{
+	font-family:Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	color: #000000;
+	font-size: 19px;
+}
+
+.studentsretting{
+	background:#080937;
+	padding: 40px 20px;
+}
+
+h5{
+	font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+	text-align: center;
+	color:#ACCDFC;
+	font-size: clamp(24px, 4vw, 40px);
+	animation: fadeUp 1s ease-out;
+}
+
+.studentsretting_container{
+	width: 100%;
+	max-width: 1200px;
+	height: auto;
+	padding-top: 20px;
+}
+
+.owl-carousel .item{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+	box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.owl-carousel .item img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    display:block;
+}
+
+.caption{
+    padding:15px;
+    text-align:center;
+    font-size:20px;
+    font-weight:bold;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	color:maroon;
+}
+
+.owl-nav button{
+    position:absolute;
+    top:45%;
+    transform:translateY(-50%);
+    width:45px;
+    height:45px;
+    background:#007bff !important;
+    color:#fff !important;
+    border-radius:50% !important;
+    font-size:30px !important;
+}
+
+.owl-nav .owl-prev{ left:-20px; }
+.owl-nav .owl-next{ right:-20px; }
+.owl-dots{ margin-top:15px; }
+
+.courses {
+    animation: fadeUp 0.5s ease-out;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+footer{
+	padding: 30px 20px;
+	background: #E2F3F7;
+}
+
+.footer_flex{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+.footer_flex_left{
+	width: 100%;
+	max-width: 350px;
+}
+
+.footer_flex_left h1{
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+	font-size: 25px;
+	color: #000000;
+	text-align: center;
+}
+
+.footer_flex_left p{
+	font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+	font-size: 15px;
+	color: #0415B9;
+	text-align: center;
+}
+
+.footer_flex_right{
+	width: 40%;
+	max-width: 600px;
+}
+
+.footer_flex_right p{
+	font-size: 11px;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	color: #000000;
+	text-align: right;
+	padding-top: 15px;
+}
+
+.footer_nav_links{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer_nav_links a{
+  color:#051564;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.2s ease;
+  font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+
+.footer_nav_links a:hover{
+	color:deeppink;
+}
+
+
+/* =========================================
+   1200px Breakpoint (Strictly in Pixels)
+   ========================================= */
+@media screen and (max-width: 1200px) {
+  
+  /* 1. Header & Navigation Adjustments */
+  header {
+    padding: 20px;
+  }
+
+  .header_flex {
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .header_flex_left {
+    width: 180px;
+    min-width: 120px;
+  }
+
+  .header_flex_left img {
+    max-width: 130px;
+  }
+
+  .header_flex_right {
+    width: 920px; 
+    max-width: 100%;
+  }
+
+  ul li {
+    font-size: 16px;
+  }
+
+  ul li a {
+    padding: 10px 10px;
+    gap: 6px;
+  }
+
+  .header_flex_right img {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* 2. Hero Banner Height */
+  .bannar {
+    height: 500px; /* Converted from rem to px */
+  }
+
+  /* 3. Popular Courses Heading */
+  .popularcourses {
+    padding: 0px 20px 20px 20px;
+  }
+
+  .courses h1 {
+    font-size: 34px;
+    padding-top: 20px;
+  }
+
+  .courses p {
+    font-size: 18px;
+    padding-top: 8px;
+  }
+
+  /* 4. Course Cards Grid */
+  .box-container {
+    gap: 15px;
+    padding: 0px 20px;
+  }
+
+  .box {
+    flex: 1 1 250px;
+    max-width: 300px;
+    padding: 15px;
+    gap: 12px;
+    border-radius: 12px;
+  }
+
+  .box img {
+    max-width: 220px;
+    height: 180px;
+    border-radius: 12px;
+  }
+
+  .box h3 {
+    font-size: 21px;
+    padding-top: 8px;
+  }
+
+  .box p {
+    font-size: 15px;
+    padding-top: 8px;
+  }
+
+  .box-btn {
+    padding: 10px 14px;
+    margin-top: 12px;
+    font-size: 14px;
+  }
+
+  /* 5. Why Choose Us Section */
+  .whychooseus {
+    padding: 40px 20px 20px 20px;
+  }
+
+  h6 {
+    font-size: 38px; /* Converted from clamp/vw to fixed px */
+    padding-top: 12px;
+  }
+
+  /* 6. Gallery Carousel Section */
+  .studentsretting {
+    padding: 35px 20px;
+  }
+
+  h5 {
+    font-size: 34px; /* Converted from clamp/vw to fixed px */
+  }
+
+  .studentsretting_container {
+    max-width: 960px;
+    padding: 20px 35px 0px 35px;
+  }
+
+  .owl-carousel .item img {
+    height: 220px;
+  }
+
+  .caption {
+    padding: 12px;
+    font-size: 18px;
+  }
+
+  .owl-nav button {
+    width: 40px;
+    height: 40px;
+    font-size: 24px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -5px;
+  }
+
+  .owl-nav .owl-next {
+    right: -5px;
+  }
+
+  /* 7. Footer Layout */
+  footer {
+    padding: 25px 20px;
+  }
+
+  .footer_flex {
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .footer_flex_left {
+    max-width: 300px;
+  }
+
+  .footer_flex_left h1 {
+    font-size: 22px;
+  }
+
+  .footer_flex_left p {
+    font-size: 14px;
+  }
+
+  .footer_flex_right {
+    max-width: 550px;
+  }
+
+  .footer_nav_links {
+    gap: 15px;
+  }
+
+  .footer_nav_links a {
+    font-size: 14px;
+  }
+
+  .footer_flex_right p {
+    font-size: 11px;
+    padding-top: 12px;
+  }
+}
+	
+/* =========================================
+   1199px Breakpoint (Strictly in Pixels)
+   ========================================= */
+@media screen and (max-width: 1199px) {
+  
+  /* 1. Main Container */
+  .container {
+    max-width: 1199px;
+    padding: 0px;
+  }
+
+  /* 2. Header & Navigation Adjustments */
+  header {
+    padding: 20px;
+  }
+
+  .header_flex {
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .header_flex_left {
+    width: 160px;
+    min-width: 120px;
+  }
+
+  .header_flex_left img {
+    max-width: 130px;
+  }
+
+  .header_flex_right {
+    width: 940px;
+  }
+
+  ul {
+    align-items: center;
+  }
+
+  ul li {
+    font-size: 16px;
+  }
+
+  ul li a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 10px;
+  }
+
+  .header_flex_right img {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* 3. Hero Banner */
+  .bannar {
+    height: 480px;
+  }
+
+  /* 4. Popular Courses Heading */
+  .popularcourses {
+    padding: 0px 20px 20px 20px;
+  }
+
+  .courses h1 {
+    font-size: 34px;
+    padding-top: 20px;
+  }
+
+  .courses p {
+    font-size: 18px;
+    padding-top: 8px;
+  }
+
+  /* 5. Course Cards Grid */
+  .coursesbox {
+    padding-top: 15px;
+  }
+
+  .box-container {
+    max-width: 1199px;
+    gap: 15px;
+    padding: 0px 20px;
+  }
+
+  .box {
+    flex: 0 1 260px;
+    max-width: 280px;
+    padding: 15px;
+    gap: 12px;
+    border-radius: 12px;
+  }
+
+  .box img {
+    max-width: 220px;
+    height: 170px;
+    border-radius: 10px;
+  }
+
+  .box h3 {
+    font-size: 20px;
+    padding-top: 8px;
+  }
+
+  .box p {
+    font-size: 15px;
+    padding-top: 8px;
+  }
+
+  .box-btn {
+    padding: 10px 14px;
+    margin-top: 12px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  /* 6. Why Choose Us Section */
+  .whychooseus {
+    padding: 40px 20px 20px 20px;
+  }
+
+  .whychooseus_img {
+    max-width: 1159px;
+  }
+
+  h6 {
+    font-size: 36px;
+    padding-top: 12px;
+  }
+
+  /* 7. Gallery Carousel Section */
+  .studentsretting {
+    padding: 35px 20px;
+  }
+
+  h5 {
+    font-size: 32px;
+  }
+
+  .studentsretting_container {
+    max-width: 960px;
+    padding: 20px 35px 0px 35px;
+  }
+
+  .owl-carousel .item {
+    border-radius: 10px;
+  }
+
+  .owl-carousel .item img {
+    height: 220px;
+  }
+
+  .caption {
+    padding: 12px;
+    font-size: 18px;
+  }
+
+  .owl-nav button {
+    width: 40px;
+    height: 40px;
+    font-size: 24px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -5px;
+  }
+
+  .owl-nav .owl-next {
+    right: -5px;
+  }
+
+  .owl-dots {
+    margin-top: 15px;
+  }
+
+  /* 8. Footer Section */
+  footer {
+    padding: 25px 20px;
+  }
+
+  .footer_flex {
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .footer_flex_left {
+    width: 300px;
+    max-width: 300px;
+  }
+
+  .footer_flex_left h1 {
+    font-size: 22px;
+  }
+
+  .footer_flex_left p {
+    font-size: 14px;
+  }
+
+  .footer_flex_right {
+    width: 600px;
+    max-width: 600px;
+  }
+
+  .footer_nav_links {
+    gap: 15px;
+  }
+
+  .footer_nav_links a {
+    font-size: 14px;
+  }
+
+  .footer_flex_right p {
+    font-size: 11px;
+    padding-top: 12px;
+  }
+}
+
+/* =========================================
+   991px Breakpoint (Tablets - Strictly in Pixels)
+   ========================================= */
+@media screen and (max-width: 991px) {
+  
+  /* 1. Main Container */
+  .container {
+    max-width: 991px;
+    padding: 0px;
+  }
+
+  /* 2. Header & Navigation Adjustments */
+  header {
+    padding: 15px 20px;
+  }
+
+  .header_flex {
+    flex-direction: column; /* Stacks logo on top of nav links for cleaner tablet layout */
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .header_flex_left {
+    width: 140px;
+    min-width: 140px;
+    text-align: center;
+  }
+
+  .header_flex_left img {
+    max-width: 120px;
+  }
+
+  .header_flex_right {
+    width: 720px;
+  }
+
+  ul {
+    justify-content: center;
+    align-items: center;
+  }
+
+  ul li {
+    font-size: 15px;
+  }
+
+  ul li a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 10px;
+  }
+
+  .header_flex_right img {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* 3. Hero Banner */
+  .bannar {
+    height: 380px;
+  }
+
+  /* 4. Popular Courses Heading */
+  .popularcourses {
+    padding: 0px 15px 15px 15px;
+  }
+
+  .courses h1 {
+    font-size: 30px;
+    padding-top: 15px;
+  }
+
+  .courses p {
+    font-size: 16px;
+    padding-top: 8px;
+  }
+
+  /* 5. Course Cards Grid (2x2 Layout on Tablets) */
+  .coursesbox {
+    padding-top: 15px;
+  }
+
+  .box-container {
+    max-width: 740px;
+    gap: 20px;
+    padding: 0px 15px;
+  }
+
+  .box {
+    flex: 0 1 320px;
+    max-width: 340px;
+    padding: 15px;
+    gap: 10px;
+    border-radius: 12px;
+  }
+
+  .box img {
+    max-width: 240px;
+    height: 170px;
+    border-radius: 10px;
+  }
+
+  .box h3 {
+    font-size: 20px;
+    padding-top: 8px;
+  }
+
+  .box p {
+    font-size: 15px;
+    padding-top: 6px;
+  }
+
+  .box-btn {
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  /* 6. Why Choose Us Section */
+  .whychooseus {
+    padding: 35px 15px 15px 15px;
+  }
+
+  .whychooseus_img {
+    max-width: 960px;
+  }
+
+  h6 {
+    font-size: 32px;
+    padding-top: 10px;
+  }
+
+  /* 7. Gallery Carousel Section */
+  .studentsretting {
+    padding: 30px 15px;
+  }
+
+  h5 {
+    font-size: 28px;
+  }
+
+  .studentsretting_container {
+    max-width: 720px;
+    padding: 15px 30px 0px 30px;
+  }
+
+  .owl-carousel .item {
+    border-radius: 10px;
+  }
+
+  .owl-carousel .item img {
+    height: 200px;
+  }
+
+  .caption {
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  .owl-nav button {
+    width: 36px;
+    height: 36px;
+    font-size: 20px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -5px;
+  }
+
+  .owl-nav .owl-next {
+    right: -5px;
+  }
+
+  .owl-dots {
+    margin-top: 12px;
+  }
+
+  /* 8. Footer Section */
+  footer {
+    padding: 25px 15px;
+  }
+
+  .footer_flex {
+    flex-direction: column; /* Stacks address and links cleanly on tablets */
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .footer_flex_left {
+    width: 400px;
+    max-width: 400px;
+  }
+
+  .footer_flex_left h1 {
+    font-size: 20px;
+  }
+
+  .footer_flex_left p {
+    font-size: 14px;
+  }
+
+  .footer_flex_right {
+    width: 680px;
+    max-width: 680px;
+  }
+
+  .footer_nav_links {
+    gap: 15px;
+  }
+
+  .footer_nav_links a {
+    font-size: 14px;
+  }
+
+  .footer_flex_right p {
+    font-size: 11px;
+    text-align: center;
+    padding-top: 15px;
+  }
+}
+	
+	
+/* =========================================
+   767px Breakpoint (Landscape Phones - Strictly in Pixels)
+   ========================================= */
+@media screen and (max-width: 767px) {
+  
+  /* 1. Main Container */
+  .container {
+    max-width: 767px;
+    padding: 0px;
+  }
+
+  /* 2. Header & Navigation Adjustments */
+  header {
+    padding: 15px 15px;
+  }
+
+  .header_flex {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .header_flex_left {
+    width: 130px;
+    min-width: 130px;
+    text-align: center;
+  }
+
+  .header_flex_left img {
+    max-width: 110px;
+  }
+
+  .header_flex_right {
+    width: 540px;
+  }
+
+  ul {
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+  }
+
+  ul li {
+    font-size: 14px;
+  }
+
+  ul li a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 8px;
+  }
+
+  .header_flex_right img {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* 3. Hero Banner */
+  .bannar {
+    height: 280px;
+  }
+
+  /* 4. Popular Courses Heading */
+  .popularcourses {
+    padding: 0px 15px 15px 15px;
+  }
+
+  .courses h1 {
+    font-size: 26px;
+    padding-top: 15px;
+  }
+
+  .courses p {
+    font-size: 15px;
+    padding-top: 6px;
+  }
+
+  /* 5. Course Cards Grid (Single Column Stack) */
+  .coursesbox {
+    padding-top: 10px;
+  }
+
+  .box-container {
+    max-width: 540px;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 0px 15px;
+  }
+
+  .box {
+    flex: 0 1 auto;
+    width: 460px;
+    max-width: 460px;
+    padding: 18px;
+    gap: 10px;
+    border-radius: 12px;
+  }
+
+  .box img {
+    max-width: 280px;
+    height: 180px;
+    border-radius: 10px;
+  }
+
+  .box h3 {
+    font-size: 20px;
+    padding-top: 8px;
+  }
+
+  .box p {
+    font-size: 14px;
+    padding-top: 6px;
+  }
+
+  .box-btn {
+    padding: 10px 16px;
+    margin-top: 10px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  /* 6. Why Choose Us Section */
+  .whychooseus {
+    padding: 30px 15px 15px 15px;
+  }
+
+  .whychooseus_img {
+    max-width: 737px;
+  }
+
+  h6 {
+    font-size: 28px;
+    padding-top: 10px;
+  }
+
+  /* 7. Gallery Carousel Section */
+  .studentsretting {
+    padding: 25px 15px;
+  }
+
+  h5 {
+    font-size: 24px;
+  }
+
+  .studentsretting_container {
+    max-width: 540px;
+    padding: 15px 25px 0px 25px;
+  }
+
+  .owl-carousel .item {
+    border-radius: 10px;
+  }
+
+  .owl-carousel .item img {
+    height: 190px;
+  }
+
+  .caption {
+    padding: 10px;
+    font-size: 15px;
+  }
+
+  .owl-nav button {
+    width: 34px;
+    height: 34px;
+    font-size: 18px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -5px;
+  }
+
+  .owl-nav .owl-next {
+    right: -5px;
+  }
+
+  .owl-dots {
+    margin-top: 10px;
+  }
+
+  /* 8. Footer Section */
+  footer {
+    padding: 20px 15px;
+  }
+
+  .footer_flex {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .footer_flex_left {
+    width: 340px;
+    max-width: 340px;
+  }
+
+  .footer_flex_left h1 {
+    font-size: 19px;
+  }
+
+  .footer_flex_left p {
+    font-size: 13px;
+  }
+
+  .footer_flex_right {
+    width: 520px;
+    max-width: 520px;
+  }
+
+  .footer_nav_links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .footer_nav_links a {
+    font-size: 13px;
+  }
+
+  .footer_flex_right p {
+    font-size: 11px;
+    text-align: center;
+    padding-top: 12px;
+  }
+}
+	
+/* =========================================
+   575px Breakpoint (Portrait Mobile Phones - Strictly in Pixels)
+   ========================================= */
+@media screen and (max-width: 575px) {
+  
+  /* 1. Main Container */
+  .container {
+    max-width: 575px;
+    padding: 0px;
+  }
+
+  /* 2. Header & Navigation Adjustments */
+  header {
+    padding: 12px 10px;
+  }
+
+  .header_flex {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .header_flex_left {
+    width: 110px;
+    min-width: 110px;
+    text-align: center;
+  }
+
+  .header_flex_left img {
+    max-width: 95px;
+  }
+
+  .header_flex_right {
+    width: 320px;
+  }
+
+  ul {
+    flex-direction: column; /* Stacks menu links vertically for easy thumb tapping */
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+  }
+
+  ul li {
+    font-size: 14px;
+    width: 300px;
+    text-align: center;
+  }
+
+  ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px 8px;
+  }
+
+  .header_flex_right img {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* 3. Hero Banner */
+  .bannar {
+    height: 200px;
+  }
+
+  /* 4. Popular Courses Heading */
+  .popularcourses {
+    padding: 0px 10px 10px 10px;
+  }
+
+  .courses h1 {
+    font-size: 22px;
+    padding-top: 12px;
+  }
+
+  .courses p {
+    font-size: 14px;
+    padding-top: 6px;
+  }
+
+  /* 5. Course Cards Grid (Compact Mobile Width) */
+  .coursesbox {
+    padding-top: 10px;
+  }
+
+  .box-container {
+    max-width: 340px;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 0px 10px;
+  }
+
+  .box {
+    flex: 0 1 auto;
+    width: 300px;
+    max-width: 300px;
+    padding: 15px;
+    gap: 8px;
+    border-radius: 10px;
+  }
+
+  .box img {
+    max-width: 260px;
+    height: 160px;
+    border-radius: 8px;
+  }
+
+  .box h3 {
+    font-size: 18px;
+    padding-top: 6px;
+  }
+
+  .box p {
+    font-size: 13px;
+    padding-top: 4px;
+  }
+
+  .box-btn {
+    padding: 8px 14px;
+    margin-top: 8px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+
+  /* 6. Why Choose Us Section */
+  .whychooseus {
+    padding: 25px 10px 10px 10px;
+  }
+
+  .whychooseus_img {
+    max-width: 555px;
+  }
+
+  h6 {
+    font-size: 22px;
+    padding-top: 8px;
+  }
+
+  /* 7. Gallery Carousel Section */
+  .studentsretting {
+    padding: 20px 10px;
+  }
+
+  h5 {
+    font-size: 20px;
+  }
+
+  .studentsretting_container {
+    max-width: 320px;
+    padding: 12px 20px 0px 20px;
+  }
+
+  .owl-carousel .item {
+    border-radius: 8px;
+  }
+
+  .owl-carousel .item img {
+    height: 170px;
+  }
+
+  .caption {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .owl-nav button {
+    width: 30px;
+    height: 30px;
+    font-size: 16px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -5px;
+  }
+
+  .owl-nav .owl-next {
+    right: -5px;
+  }
+
+  .owl-dots {
+    margin-top: 8px;
+  }
+
+  /* 8. Footer Section */
+  footer {
+    padding: 20px 10px;
+  }
+
+  .footer_flex {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .footer_flex_left {
+    width: 300px;
+    max-width: 300px;
+  }
+
+  .footer_flex_left h1 {
+    font-size: 18px;
+  }
+
+  .footer_flex_left p {
+    font-size: 12px;
+  }
+
+  .footer_flex_right {
+    width: 300px;
+    max-width: 300px;
+  }
+
+  .footer_nav_links {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .footer_nav_links a {
+    font-size: 12px;
+  }
+
+  .footer_flex_right p {
+    font-size: 10px;
+    text-align: center;
+    padding-top: 10px;
+  }
+}
+
+	
+/* =========================================
+   380px Breakpoint (Extra-Small Mobile Phones - Strictly in Pixels)
+   ========================================= */
+@media screen and (max-width: 380px) {
+  
+  /* 1. Main Container */
+  .container {
+    max-width: 380px;
+    padding: 0px;
+  }
+
+  /* 2. Header & Navigation Adjustments */
+  header {
+    padding: 10px 8px;
+  }
+
+  .header_flex {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .header_flex_left {
+    width: 90px;
+    min-width: 90px;
+    text-align: center;
+  }
+
+  .header_flex_left img {
+    max-width: 85px;
+  }
+
+  .header_flex_right {
+    width: 290px;
+  }
+
+  ul {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+  }
+
+  ul li {
+    font-size: 13px;
+    width: 280px;
+    text-align: center;
+  }
+
+  ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 5px 6px;
+  }
+
+  .header_flex_right img {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* 3. Hero Banner */
+  .bannar {
+    height: 160px;
+  }
+
+  /* 4. Popular Courses Heading */
+  .popularcourses {
+    padding: 0px 8px 8px 8px;
+  }
+
+  .courses h1 {
+    font-size: 20px;
+    padding-top: 10px;
+  }
+
+  .courses p {
+    font-size: 13px;
+    padding-top: 5px;
+  }
+
+  /* 5. Course Cards Grid (Fits 320px+ Screens Safely) */
+  .coursesbox {
+    padding-top: 8px;
+  }
+
+  .box-container {
+    max-width: 300px;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 0px 8px;
+  }
+
+  .box {
+    flex: 0 1 auto;
+    width: 280px;
+    max-width: 280px;
+    padding: 12px;
+    gap: 8px;
+    border-radius: 8px;
+  }
+
+  .box img {
+    max-width: 240px;
+    height: 140px;
+    border-radius: 6px;
+  }
+
+  .box h3 {
+    font-size: 17px;
+    padding-top: 5px;
+  }
+
+  .box p {
+    font-size: 12px;
+    padding-top: 4px;
+  }
+
+  .box-btn {
+    padding: 8px 12px;
+    margin-top: 8px;
+    border-radius: 4px;
+    font-size: 12px;
+  }
+
+  /* 6. Why Choose Us Section */
+  .whychooseus {
+    padding: 20px 8px 8px 8px;
+  }
+
+  .whychooseus_img {
+    max-width: 364px;
+  }
+
+  h6 {
+    font-size: 19px;
+    padding-top: 6px;
+  }
+
+  /* 7. Gallery Carousel Section */
+  .studentsretting {
+    padding: 18px 8px;
+  }
+
+  h5 {
+    font-size: 18px;
+  }
+
+  .studentsretting_container {
+    max-width: 290px;
+    padding: 10px 18px 0px 18px;
+  }
+
+  .owl-carousel .item {
+    border-radius: 8px;
+  }
+
+  .owl-carousel .item img {
+    height: 150px;
+  }
+
+  .caption {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .owl-nav button {
+    width: 28px;
+    height: 28px;
+    font-size: 14px !important;
+  }
+
+  .owl-nav .owl-prev {
+    left: -4px;
+  }
+
+  .owl-nav .owl-next {
+    right: -4px;
+  }
+
+  .owl-dots {
+    margin-top: 6px;
+  }
+
+  /* 8. Footer Section */
+  footer {
+    padding: 16px 8px;
+  }
+
+  .footer_flex {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .footer_flex_left {
+    width: 280px;
+    max-width: 280px;
+  }
+
+  .footer_flex_left h1 {
+    font-size: 16px;
+  }
+
+  .footer_flex_left p {
+    font-size: 11px;
+  }
+
+  .footer_flex_right {
+    width: 280px;
+    max-width: 280px;
+  }
+
+  .footer_nav_links {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .footer_nav_links a {
+    font-size: 11px;
+  }
+
+  .footer_flex_right p {
+    font-size: 10px;
+    text-align: center;
+    padding-top: 8px;
+  }
+}
+
+	
+	
+</style>	
+	
+	
+	
+	
+	
+	
+	
+</head>
+
+<body>
+	
+<section>
+<div class="container">
+	<header>
+	  <div class="header_flex">
+	<div class="header_flex_left">
+	<img src="Home page/pic/Blue and Green Modern Education Center Badge Logo.webp" alt=""/>	
+		
+	</div>	
+		
+	
+<div class="header_flex_right">	
+<nav>
+	<ul>
+	<li><a href="index.html">HOME</a></li>	
+<li><a href="Form/oeka (2).html">FAQ</a></li>	
+<li><a href="ABOUT US/about us.html">ABOUT US</a></li>
+<li><a href="placement/index.html">PLACEMENT</a></li>
+<li><a href="https://www.facebook.com/share/1Akgr3YYEC/"><img src="Home page/pic/icons8-facebook-48.webp" alt=""/></a></li>
+<li><a href="https://youtube.com/@braintechbagnancampus?si=59cm4CE75lk74c74"><img src="Home page/pic/icons8-youtube-logo-94.webp" alt=""/></a></li>
+		<li><a href="call"><img src="Home page/pic/6.webp" alt=""/>CALL NOW <br> 9775145199, 8535831526</a></li>	
+</ul>
+</nav>
+		</div>
+		</div>
+	</header>
+	
+	</div>	
+</section><!--header part ends here-->
+
+	
+	
+<section class="bannar">
+<div class="slider">
+	
+<div class="slide one">
+          <img src="Home page/pic/banner3.webp" alt="" />
+    </div>
+        <div class="slide two">
+          <img src="Home page/pic/Financial Accounting.webp" alt="" />
+          
+        </div>
+        <div class="slide three">
+          <img src="Home page/pic/Expert Trainers copy.webp" alt="" />
+          
+        </div>
+        <div class="slide four">
+          <img src="Home page/pic/offer.webp" alt="" />
+          
+        </div>
+	<div class="slide five">
+	
+	<img src="Home page/pic/banner3.webp" alt=""/>
+	
+	</div>
+        	
+</div>	
+</section><!--banner section ends here-->
+	
+
+	
+
+<section class="popularcourses">
+<div class="container">
+<div class="courses">
+	<h1>our popular coures</h1>
+<p>we provide job oriented most demanded Courses</p>
+</div>	
+</div>	
+</section><!--popularcourses part ends here-->	
+	
+<section class="coursesbox">
+
+<div class="box-container">
+	
+<div class="box">
+<img src="Home page/pic/Image Aug 9, 2026, 07_53_04 PM.webp" alt=""/>
+<h3>Graphic Design & Web Design</h3>	
+<p>Step into world of creativity with the best institute in Howrah,where learning meets innovation.Our certified faculty brings industry experience and mentorship to guide yourjourney. </p>	
+	<a href="graphics/desgn.html" class="box-btn">READ MORE</a>
+</div><!--box ends here-->	
+	
+	 
+	
+<div class="box">
+<img src="Home page/pic/77adf449-9dcc-43bf-80ae-881ca2022a2c.webp" alt=""/>
+<h3>Hardware and Networking</h3>
+<p>specialized program designed to provide students with the technical skills and knowledge required to work with computer hardware,network system,and troubleshooting.</p>
+<a href="hardware html/hardware.html" class="box-btn">READ MORE</a>
+	</div><!--box ends here-->	
+	
+<div class="box">
+<img src="Home page/pic/WhatsApp Image 2026-08-04 at 20.39.31.webp" alt=""/>
+<h3>Financial Accounting</h3>
+<p>Financial accounting course teaches you about the streams of accounting,as well as the concept of financial statements and the basic structure of a balance sheet. you will learn about the components of a profit and lose account. </p>
+<a href="FA/fa desgn..html" class="box-btn">READ MORE</a>
+</div><!--box end here-->
+	
+<div class="box">
+<img src="Home page/pic/Image Aug 9, 2026, 07_47_52 PM.webp" alt=""/>	
+<h3>Short Course</h3>
+<p>Smart Office course teaches basic <br><span style="font-size:18px;"> IT smart,<br>Web smart, <br>PC smart,<br>Tally GST,<br> CCA</span></p>
+<a href="shortcoure/index.html" class="box-btn">READ MORE</a>	
+</div><!--box end here-->	
+	
+</div><!--box-container ends here-->	
+	
+	
+</section><!--coursesbox ends here-->
+	
+	
+<section class="whychooseus">
+<div class="container">
+<h6>WHY CHOOSE BRAINTECH</h6>
+<img src="Home page/pic/pic.webp" alt="" class="whychooseus_img"/>	
+</div>	
+	
+	
+	
+</section><!--whychooseus part ends here-->
+
+<section class="studentsretting">
+	
+<h5>OUR CENTER GALLERY</h5>	
+	
+<div class="studentsretting_container">
+	
+	
+	
+	
+<div class="owl-carousel">
+
+<div class="item">
+<img src="Home page/pic/TCS-Logo.webp" alt="">
+<div class="caption">TRIBUTES TO R.N TAGORE</div>
+</div>
+
+<div class="item">
+<img src="Home page/pic/Untitled-1.webp" alt="">
+<div class="caption">ART EXSIBITION</div>
+</div>
+
+<div class="item">
+<img src="Home page/pic/icici-logo-icici-icon-free-free-vector.webp" alt="">
+<div class="caption">SEMINAR</div>
+</div>
+
+<div class="item">
+<img src="Home page/pic/WhatsApp Image 2026-08-09 at 11.47.53.webp" alt="">
+<div class="caption">TEACHER'S DAY CELEBRATION</div>
+</div>
+
+
+
+
+
+</div>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<script>
+$('.owl-carousel').owlCarousel({
+    loop:true,
+    margin:20,
+    nav:true,
+    dots:true,
+    autoplay:true,
+    autoplayTimeout:3000,
+    autoplayHoverPause:true,
+    smartSpeed:800,
+    navText:[
+        '&#10094;',
+        '&#10095;'
+    ],
+    responsive:{
+        0:{
+            items:1
+        },
+        600:{
+            items:2
+        },
+        1000:{
+            items:3
+        }
+    }
+});
+</script>	
+	
+	
+	
+	
+</div>	
+	
+	
+	
+	
+</section><!--studentsretting ends here-->
+	
+<section>
+<div class="container">
+	<footer>
+	<div class="footer_flex">
+	<div class="footer_flex_left">
+	<h1>ADDRESS:-</h1>
+	<p>Santosh Bhavan,4TH Floor<br>Near PNB Bank,<br> Bagnan Bus Stand, Bagnan,<br> Howrah-711303, West Bengal</p>
+		</div>	
+		
+	<div class="footer_flex_right">
+	<nav class="footer_nav">
+	<ul class="footer_nav_links">
+	<a href="graphics/desgn.html">GRAPHIC & WEB DESIGN</a>	
+	<a href="hardware html/hardware.html">HARDWARE & NETWORKING</a>	
+	<a href="FA/fa desgn..html">FINANCIAL ACCOUNTING</a>
+	<a href="shortcoure/index.html">SHORT COURSE</a>
+		
+		</ul>	
+		
+	
+		
+	</nav>	
+		
+	<p>© 2026 BRAINTECH Computer Academy. All Rights Reserved.</p>	
+	</div>
+		
+	</div>
+	
+	
+	
+	</footer>
+	</div>	
+
+
+	
+</section><!-- this section ends here-->
+</body>
+</html>
